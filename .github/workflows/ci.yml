@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: lint
-        uses: ./action
+        uses: ./
         with:
           paths: corpus/inputs
           mode: report

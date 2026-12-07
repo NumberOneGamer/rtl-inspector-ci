@@ -40,7 +40,7 @@ enforce mode; `2` usage error; `3` IO or internal error.
 ## Action
 
 ```yaml
-- uses: NumberOneGamer/rtl-inspector-ci/action@v1
+- uses: NumberOneGamer/rtl-inspector-ci@v1
   with:
     paths: docs src        # default: .
     mode: enforce          # default: report
@@ -48,7 +48,8 @@ enforce mode; `2` usage error; `3` IO or internal error.
     baseline: .rtl-baseline.json
 ```
 
-Findings become annotations with exact ranges, and the job summary carries the table.
+The action manifest lives at the repository root, so the reference is the short form. Findings
+become annotations with exact ranges, and the job summary carries the table.
 Outputs: `total`, `suppressed`, `blocking`. The action runs on a bundled runtime with no
 network fetch, so a run is reproducible from the tag.
 

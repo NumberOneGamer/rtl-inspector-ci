@@ -30,4 +30,4 @@ outputs:
     description: 'Findings at or above the threshold.'
 runs:
   using: 'node20'
-  main: 'run.js'
+  main: 'action/run.js'

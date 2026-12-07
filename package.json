@@ -1,6 +1,6 @@
 {
   "name": "rtl-inspector-ci",
-  "version": "1.0.0-spec",
+  "version": "1.0.0",
   "description": "Lint broken bidirectional text and invisible bidi controls (Trojan Source, CVE-2021-42574) in UTF-8 text and Markdown. CLI and GitHub Action.",
   "bin": {
     "rtl-inspector": "cli.js"
@@ -9,6 +9,7 @@
     "cli.js",
     "core.js",
     "engine-shipped.js",
+    "action.yml",
     "action/"
   ],
   "scripts": {

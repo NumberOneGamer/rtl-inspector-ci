@@ -2,7 +2,7 @@
 // rtl-inspector CLI (v1 contract). Scratch build: no packaging yet.
 const fs=require('fs'), path=require('path'), crypto=require('crypto');
 const {checkBuffer, loadEngine, engineHash}=require('./core.js');
-const VERSION='1.0.0-spec', CONTRACT='1.0.0';
+const VERSION='1.0.0', CONTRACT='1.0.0';
 const RULES=[['RTL001','note'],['RTL002','warning'],['RTL003','warning'],['RTL004','warning'],['RTL005','warning'],['RTL006','diagnostic'],['SEC001','error']];
 const RANK={note:1,warning:2,error:3};
 const TEXT_EXT=new Set(['.txt','.md','.markdown','.text']);
