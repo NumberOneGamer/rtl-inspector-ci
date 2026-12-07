@@ -76,6 +76,19 @@ each fixture's exact code points.
 node verify.js   # regenerates reports in memory and diffs against corpus/expected-v1
 ```
 
+## Releasing
+
+1. Land the release commit on `main` and wait for CI to pass.
+2. Tag it twice: `git tag -a v1.x.y -m "..."` for the release, and `git tag v1` on the same commit.
+3. Push both: `git push origin refs/tags/v1.x.y refs/tags/v1`.
+4. Verify on the remote: `git ls-remote --tags origin` must show `v1.x.y^{}` and `v1` at the same
+   commit.
+
+`v1` is a moving alias, not an immutable tag. A later release force-moves it
+(`git push --force origin refs/tags/v1`) so consumers on `@v1` get fixes; that is deliberate and
+must be a conscious step. Never reuse a `v1.x.y` tag. The action manifest must stay at the
+repository root, or `uses: owner/repo@v1` stops resolving.
+
 ## Licence
 
 Apache License 2.0. See `LICENSE` and `NOTICE`. The bundled bidi-js engine is MIT; its notice is in
