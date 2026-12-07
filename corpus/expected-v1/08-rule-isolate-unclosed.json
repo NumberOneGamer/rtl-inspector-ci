@@ -1,0 +1,71 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "08-rule-isolate-unclosed.txt",
+      "findings": [
+        {
+          "rule": "RTL004",
+          "severity": "warning",
+          "line": 1,
+          "column": 9,
+          "end_line": 1,
+          "end_column": 9,
+          "byte_offset": {
+            "start": 14,
+            "end": 17
+          },
+          "code_point": {
+            "start": 8,
+            "end": 8
+          },
+          "why": "بدأت عزلًا (RLI) ولم تُغلقه بـ PDI. العزل المفتوح يستمر إلى نهاية الفقرة، فينقلب اتجاه كل ما بعده ولا يظهر الاتجاه المقصود إلا في جزء من النص.",
+          "paragraph_direction": null,
+          "suppressed": false
+        }
+      ],
+      "diagnostics": [],
+      "summary": {
+        "total": 1,
+        "by_severity": {
+          "warning": 1
+        },
+        "by_rule": {
+          "RTL004": 1
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "warning": 1
+    },
+    "by_rule": {
+      "RTL004": 1
+    }
+  }
+}

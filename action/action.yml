@@ -1,0 +1,33 @@
+name: 'RTL Inspector CI'
+description: 'Fail the build on broken bidirectional text and invisible bidi controls (Trojan Source, CVE-2021-42574).'
+author: 'Jarvis'
+branding:
+  icon: 'type'
+  color: 'blue'
+inputs:
+  paths:
+    description: 'Files or directories to check (UTF-8 text and Markdown).'
+    required: false
+    default: '.'
+  mode:
+    description: 'report (never fails the step) or enforce (fails on findings at or above threshold).'
+    required: false
+    default: 'report'
+  severity:
+    description: 'Lowest severity that blocks in enforce mode: note, warning or error.'
+    required: false
+    default: 'error'
+  baseline:
+    description: 'Path to a baseline file of accepted findings.'
+    required: false
+    default: ''
+outputs:
+  total:
+    description: 'Findings not suppressed.'
+  suppressed:
+    description: 'Findings suppressed by the baseline.'
+  blocking:
+    description: 'Findings at or above the threshold.'
+runs:
+  using: 'node20'
+  main: 'run.js'

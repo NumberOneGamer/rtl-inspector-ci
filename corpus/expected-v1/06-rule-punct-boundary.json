@@ -1,0 +1,71 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "06-rule-punct-boundary.txt",
+      "findings": [
+        {
+          "rule": "RTL002",
+          "severity": "warning",
+          "line": 1,
+          "column": 19,
+          "end_line": 1,
+          "end_column": 20,
+          "byte_offset": {
+            "start": 23,
+            "end": 25
+          },
+          "code_point": {
+            "start": 18,
+            "end": 19
+          },
+          "why": "علامة الترقيم محايدة، فتأخذ اتجاه الفقرة لا اتجاه الكلمة التي قبلها. هنا التصقت بالطرف المقابل من المقطع السابق: الفاصلة أو النقطة تظهر قبل الكلمة اللاتينية أو الرقم بدل أن تليه. إن كانت العلامة تخص ذلك المقطع، ثبّت اتجاهها معه.",
+          "paragraph_direction": null,
+          "suppressed": false
+        }
+      ],
+      "diagnostics": [],
+      "summary": {
+        "total": 1,
+        "by_severity": {
+          "warning": 1
+        },
+        "by_rule": {
+          "RTL002": 1
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "warning": 1
+    },
+    "by_rule": {
+      "RTL002": 1
+    }
+  }
+}

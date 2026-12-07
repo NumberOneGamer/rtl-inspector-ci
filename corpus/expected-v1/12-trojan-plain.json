@@ -1,0 +1,71 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "12-trojan-plain.txt",
+      "findings": [
+        {
+          "rule": "SEC001",
+          "severity": "error",
+          "line": 1,
+          "column": 9,
+          "end_line": 1,
+          "end_column": 9,
+          "byte_offset": {
+            "start": 15,
+            "end": 18
+          },
+          "code_point": {
+            "start": 8,
+            "end": 8
+          },
+          "why": "Invisible bidi control U+202E: can hide or reorder source text (Trojan Source, CVE-2021-42574).",
+          "paragraph_direction": null,
+          "suppressed": false
+        }
+      ],
+      "diagnostics": [],
+      "summary": {
+        "total": 1,
+        "by_severity": {
+          "error": 1
+        },
+        "by_rule": {
+          "SEC001": 1
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "error": 1
+    },
+    "by_rule": {
+      "SEC001": 1
+    }
+  }
+}

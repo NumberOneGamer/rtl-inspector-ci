@@ -1,0 +1,90 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "05-rule-numbers-rtl.txt",
+      "findings": [
+        {
+          "rule": "RTL001",
+          "severity": "note",
+          "line": 1,
+          "column": 9,
+          "end_line": 1,
+          "end_column": 11,
+          "byte_offset": {
+            "start": 15,
+            "end": 18
+          },
+          "code_point": {
+            "start": 8,
+            "end": 10
+          },
+          "why": "الأرقام تأخذ مستوى زوجيًا فتُرسم من اليسار لليمين داخل فقرة عربية. الرسم سليم الآن، لكن أي إشارة أو نسبة تُلصق بها ستأخذ اتجاه الفقرة وقد تنقلب.",
+          "paragraph_direction": null,
+          "suppressed": false
+        },
+        {
+          "rule": "RTL001",
+          "severity": "note",
+          "line": 1,
+          "column": 31,
+          "end_line": 1,
+          "end_column": 34,
+          "byte_offset": {
+            "start": 52,
+            "end": 56
+          },
+          "code_point": {
+            "start": 30,
+            "end": 33
+          },
+          "why": "الأرقام تأخذ مستوى زوجيًا فتُرسم من اليسار لليمين داخل فقرة عربية. الرسم سليم الآن، لكن أي إشارة أو نسبة تُلصق بها ستأخذ اتجاه الفقرة وقد تنقلب.",
+          "paragraph_direction": null,
+          "suppressed": false
+        }
+      ],
+      "diagnostics": [],
+      "summary": {
+        "total": 2,
+        "by_severity": {
+          "note": 2
+        },
+        "by_rule": {
+          "RTL001": 2
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total": 2,
+    "by_severity": {
+      "note": 2
+    },
+    "by_rule": {
+      "RTL001": 2
+    }
+  }
+}

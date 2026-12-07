@@ -1,0 +1,26 @@
+{
+  "name": "rtl-inspector-ci",
+  "version": "1.0.0-spec",
+  "description": "Lint broken bidirectional text and invisible bidi controls (Trojan Source, CVE-2021-42574) in UTF-8 text and Markdown. CLI and GitHub Action.",
+  "bin": {
+    "rtl-inspector": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "core.js",
+    "engine-shipped.js",
+    "action/"
+  ],
+  "scripts": {
+    "verify": "node verify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NumberOneGamer/rtl-inspector-ci.git"
+  },
+  "author": "NumberOneGamer",
+  "license": "Apache-2.0"
+}

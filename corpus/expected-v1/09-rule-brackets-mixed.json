@@ -1,0 +1,71 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "09-rule-brackets-mixed.txt",
+      "findings": [
+        {
+          "rule": "RTL005",
+          "severity": "warning",
+          "line": 1,
+          "column": 9,
+          "end_line": 1,
+          "end_column": 19,
+          "byte_offset": {
+            "start": 15,
+            "end": 26
+          },
+          "code_point": {
+            "start": 8,
+            "end": 18
+          },
+          "why": "قواعد N0 تجعل القوس يأخذ اتجاه أقوى محرف بداخله، أو اتجاه الفقرة إن لم يوجد. حين يخالف اتجاهُ القوس اتجاهَ ما بداخله يُرسم القوس معكوسًا أو يبدو أنه يحيط المقطع المجاور بدلًا من محتواه.",
+          "paragraph_direction": null,
+          "suppressed": false
+        }
+      ],
+      "diagnostics": [],
+      "summary": {
+        "total": 1,
+        "by_severity": {
+          "warning": 1
+        },
+        "by_rule": {
+          "RTL005": 1
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "warning": 1
+    },
+    "by_rule": {
+      "RTL005": 1
+    }
+  }
+}

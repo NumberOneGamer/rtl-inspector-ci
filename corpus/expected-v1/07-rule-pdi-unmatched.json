@@ -1,0 +1,71 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "07-rule-pdi-unmatched.txt",
+      "findings": [
+        {
+          "rule": "RTL003",
+          "severity": "warning",
+          "line": 1,
+          "column": 8,
+          "end_line": 1,
+          "end_column": 8,
+          "byte_offset": {
+            "start": 13,
+            "end": 16
+          },
+          "code_point": {
+            "start": 7,
+            "end": 7
+          },
+          "why": "هذا المحرف ينهي عزلًا (PDI) دون أن يكون قبله بداية عزل LRI/RLI/FSI. إنهاء عزل غير مفتوح يقطع العزل الخارجي، فيتسرّب اتجاه النص من نقطة غير مقصودة.",
+          "paragraph_direction": null,
+          "suppressed": false
+        }
+      ],
+      "diagnostics": [],
+      "summary": {
+        "total": 1,
+        "by_severity": {
+          "warning": 1
+        },
+        "by_rule": {
+          "RTL003": 1
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "by_severity": {
+      "warning": 1
+    },
+    "by_rule": {
+      "RTL003": 1
+    }
+  }
+}

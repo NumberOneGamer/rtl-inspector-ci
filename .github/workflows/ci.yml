@@ -1,0 +1,25 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  corpus:
+    name: golden corpus
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node verify.js
+
+  dogfood:
+    name: run the action on the fixtures
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: lint
+        uses: ./action
+        with:
+          paths: corpus/inputs
+          mode: report
+      - run: echo "total=${{ steps.lint.outputs.total }} blocking=${{ steps.lint.outputs.blocking }}"

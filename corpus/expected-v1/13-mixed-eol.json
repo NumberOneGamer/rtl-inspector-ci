@@ -1,0 +1,43 @@
+{
+  "tool": "rtl-inspector",
+  "version": "1.0.0-spec",
+  "contract_version": "1.0.0",
+  "generated_at": null,
+  "engine": {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "tables_hash": "c9dcd9aacfdaca16"
+  },
+  "config": {
+    "mode": "report",
+    "threshold": "error",
+    "ruleset": [
+      "RTL001",
+      "RTL002",
+      "RTL003",
+      "RTL004",
+      "RTL005",
+      "RTL006",
+      "SEC001"
+    ],
+    "baseline": null,
+    "suppressed_count": 0
+  },
+  "files": [
+    {
+      "path": "13-mixed-eol.txt",
+      "findings": [],
+      "diagnostics": [],
+      "summary": {
+        "total": 0,
+        "by_severity": {},
+        "by_rule": {}
+      }
+    }
+  ],
+  "summary": {
+    "total": 0,
+    "by_severity": {},
+    "by_rule": {}
+  }
+}
